@@ -1,0 +1,4 @@
+interface:
+  display_name: "生成 HTML 报告"
+  short_description: "从日志、统计数据和附件生成证据驱动的 HTML 分析报告"
+  default_prompt: "Use $generate-html-report to generate an evidence-driven HTML analysis report from logs, statistics, and attachments."
